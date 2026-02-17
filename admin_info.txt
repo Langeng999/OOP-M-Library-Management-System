@@ -3,3 +3,4 @@
 3|Cheata|Female|0888184347|Cheata@gmail.com|Marketing|2011
 4|Jennie|Female|012944025|jennie@gmail.com|Sale|1601
 5|Kim|Female|08828182|kim@gmail.com|Finance|999
+12|Admin|Female|0934293429|admin@gmail.com|Manager|123

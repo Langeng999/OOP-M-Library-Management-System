@@ -34,9 +34,7 @@ bool MemberInfo() {
         if (uname == username && pass == password && role == "Member") {
             return true;
         }
-        file.close();
-        cout << "Invalid username or password!\n";
-        return false;
+
     }
     return false;
 }

@@ -15,8 +15,9 @@ bool isAvailable(const string &s)
     return (!s.empty() && s[0] == '1');
 }
 
-void member_manu(int memberId)
-{
+void member_manu(int memberID)
+{   
+    
     int option = 0;
     char addMore = 'y';
 
@@ -32,7 +33,6 @@ void member_manu(int memberId)
 
         cin >> option;
 
-        // ------------------ 1) VIEW ------------------
         if (option == 1)
         {
             ifstream inFile("books.txt");
@@ -170,7 +170,7 @@ void member_manu(int memberId)
                     remove("books.txt");
                     rename("tmp.txt", "books.txt");
 
-                    createLoan(memberId, targetId);
+                    createLoan(memberID, targetId);
                 }
             }
         }
@@ -263,7 +263,7 @@ void member_manu(int memberId)
                     remove("books.txt");
                     rename("tmp.txt", "books.txt");
 
-                    closeLoan(memberId, targetId);
+                    closeLoan(memberID, targetId);
                 }
             }
         }
